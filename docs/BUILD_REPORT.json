@@ -1,0 +1,43 @@
+{
+  "version": "BlastMesh-0.1.0-dev",
+  "date": "2026-12-02",
+  "target": "blastmesh_heltec_v3",
+  "board": "Heltec V3 / ESP32-S3 / 8 MB / SX1262",
+  "upstream_commit": "860011d2dc4d01ecc3719f795821e4a755970a53",
+  "platformio": "6.1.18",
+  "espressif32": "6.11.0",
+  "static_ram_bytes": 67908,
+  "static_ram_limit_bytes": 327680,
+  "application_flash_bytes": 1279761,
+  "application_partition_bytes": 3342336,
+  "artifacts": {
+    "firmware.bin": {
+      "bytes": 1280176,
+      "sha256": "70aa5cc2a14af163f3d561f325d4ebbc204057c2cec461f0b3954dfc87fb42db"
+    },
+    "firmware-merged.bin": {
+      "bytes": 1345712,
+      "sha256": "3e53fd96ae1f51842cf4a42169cd6c4d2b95d757916929f426d07b796df42f08"
+    },
+    "partitions.bin": {
+      "bytes": 3072,
+      "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+    }
+  },
+  "checks": [
+    "host tests passed",
+    "ESP32-S3 compilation and mergebin passed",
+    "image checksum and validation hash valid",
+    "ELF contains BaseUSB and MQTTBridge",
+    "ELF excludes WebConfigServer, AsyncElegantOTA, SNMP and display implementations"
+  ],
+  "physical_validation": false,
+  "bridge_msc_end_to_end_validation": false,
+  "map_inclusion_validation": false,
+  "limitations": [
+    "USB-to-RF disabled after each boot",
+    "bounded exact-content cache cannot coordinate other gateways",
+    "dynamic Wi-Fi/TLS heap must be measured on hardware",
+    "dependencies outside the pinned upstream use the versions resolved by PlatformIO; no fully locked transitive build claim"
+  ]
+}
